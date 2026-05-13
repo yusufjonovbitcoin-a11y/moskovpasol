@@ -1,0 +1,12 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+node_modules/
+out/
+dist/
+.vercel/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
