@@ -1,0 +1,38 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Build / cache
+web/out/
+web/dist/
+*.tsbuildinfo
+.cache/
+.vercel/
+
+# Python
+backend/__pycache__/
+backend/.venv/
+backend/venv/
+*.pyc
+.Python
+
+# Playwright / generated media (local only)
+backend/fake_cam.y4m
+*.y4m
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs & debug screenshots (optional — remove line if you want PNGs in git)
+backend/check_*.png
+backend/captcha_img.png
+backend/login_result.png
+backend/registration_success.png
